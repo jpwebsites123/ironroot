@@ -32,11 +32,7 @@ body {
   }
 }
 
-/* ---------- Signature: the spade-cut section edge ----------
-   Every major section on the site is cut at a low, deliberate
-   angle on one corner, like a blade edge dug into a slope,
-   instead of a soft rounded corner. Used instead of generic
-   rounded-corner cards throughout. */
+/* ---------- Signature: the spade-cut section edge ---------- */
 .cut-br {
   clip-path: polygon(0 0, 100% 0, 100% calc(100% - 56px), calc(100% - 56px) 100%, 0 100%);
 }
@@ -53,6 +49,26 @@ body {
 
 .container-wide {
   @apply mx-auto w-full max-w-[1440px] px-6 md:px-10 lg:px-16;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes growLine {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
 }
 
 .reveal {
